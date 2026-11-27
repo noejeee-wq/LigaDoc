@@ -1,0 +1,17 @@
+/* Страница без JavaScript: серверная разметка, читаемая и с рабочими ссылками. */
+body { margin: 0; font: 16px/1.6 Arial, sans-serif; color: #17171a; background: #f8faff; }
+#app { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+a { color: #1540b1; }
+h1 { font-size: 32px; line-height: 1.2; }
+h2 { font-size: 24px; line-height: 1.25; margin-top: 32px; }
+h3 { font-size: 18px; }
+ul, ol { padding-left: 20px; }
+svg { width: 20px; height: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+input, textarea, select, button { font: inherit; padding: 8px; max-width: 100%; }
+.dc-row { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; }
+.dc-row small { display: block; color: #586174; }
+.dc-rows { list-style: none; padding: 0; }
+.dp-atmosphere { display: none; }
+.field { margin: 16px 0; }
+.field label { display: block; font-weight: 700; }
